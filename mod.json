@@ -6,7 +6,7 @@
 	"version" : "0.9.8",
 	"modType" : "Expansion",
 	"compatibility" : {
-		"min" : "1.7.0"
+		"min" : "1.8.0"
 	},
 	"chinese" : {
 		"name" : "扩展模组（Andruids Expansion）",

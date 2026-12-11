@@ -54,7 +54,7 @@
 				"stacking" : "Blood Dragons"
 			},
 			"drainsLife" : {
-				"type" : "COMBAT_EVENT_TRIGGER",
+				"type" : "BATTLE_EVENT_TRIGGER",
 				"subtype" : "lifeDrain",
 				"val" : 40
 			},
@@ -197,7 +197,7 @@
 			{
 				"bonus" : {
 					"type" : "FEARFUL",
-					"valueType" : "INDEPENDENT_MAX",
+					"valueType" : "AT_LEAST",
 					"description" : "PLACEHOLDER"
 				},
 				"values" : [
