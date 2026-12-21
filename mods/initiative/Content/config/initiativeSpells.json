@@ -13,10 +13,8 @@
 		"level" : 1,
 		"power" : 3,
 		"defaultGainChance" : 0,
-		"gainChance" : {
-		},
-		"counters" : {
-		},
+		"gainChance" : {},
+		"counters" : {},
 		"graphics" : {
 			"iconEffect" : "battleInitiativeEffect"
 		},
@@ -53,10 +51,8 @@
 				}
 			},
 
-			"none" : {
-			},
-			"basic" : {
-			},
+			"none" : {},
+			"basic" : {},
 			"advanced" : {
 				"battleEffects" : {
 					"timed" : {
@@ -82,8 +78,7 @@
 				}
 			}
 		},
-		"targetCondition" : {
-		},
+		"targetCondition" : {},
 		"flags" : {
 			"positive" : true
 		}

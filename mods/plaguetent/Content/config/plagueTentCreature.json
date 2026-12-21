@@ -39,7 +39,6 @@
 		"hitPoints" : 125,
 		"speed" : 0,
 		"abilities" : {
-
 			"plagueCasting" : {
 				"type" : "SPELLCASTER",
 				"subtype" : "spell.plagueTentPlague",
