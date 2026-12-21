@@ -42,15 +42,15 @@
 						"anyOf",
 						{
 							"type" : "HAS_ANOTHER_BONUS_LIMITER",
-							"parameters" : [
-								"SPELLCASTER"
-							]
+							"bonusType" : "SPELLCASTER"
 						},
 						{
 							"type" : "HAS_ANOTHER_BONUS_LIMITER",
-							"parameters" : [
-								"ENCHANTER"
-							]
+							"bonusType" : "ENCHANTER"
+						},
+						{
+							"type" : "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType" : "RANDOM_SPELLCASTER"
 						}
 					]
 				}
@@ -63,7 +63,7 @@
 				"large" : "newpb/powerbondLargeBasic.png",
 				"scenarioBonus" : "newpb/bonusBlank.png"
 			},
-			"description" : "{Basic Power Bond}\n\nAllied creatues have 15% chance to deal 2 damage (per crature) after each melee attack. Creatures that cast spells have 1 additional cast.",
+			"description" : "{Basic Power Bond}\n\nAllied creatures have a 15% chance to deal 2 additional magic damage per surviving creature after each melee strike, including retaliation. Spellcasting creatures gain one additional spell use.",
 			//but Hero's Spell Power is reduced by x.
 			"effects" : {
 				"attack" : {
@@ -78,7 +78,7 @@
 				"large" : "newpb/powerbondLargeAdvanced.png",
 				"scenarioBonus" : "newpb/bonusBlank.png"
 			},
-			"description" : "{Advanced Power Bond}\n\nAllied creatues have 30% chance to deal 2 damage (per crature) after each melee attack. Creatures that cast spells have 1 additional cast.",
+			"description" : "{Advanced Power Bond}\n\nAllied creatures have a 30% chance to deal 2 additional magic damage per surviving creature after each melee strike, including retaliation. Spellcasting creatures gain one additional spell use.",
 			"effects" : {
 				"attack" : {
 					"val" : 30
@@ -93,7 +93,7 @@
 				"scenarioBonus" : "newpb/bonusBlank.png"
 			},
 			//"description" : "{Expert Power Bond}\n\nAllied creatues have 45% chance to deal 2 damage (per crature) after each attack. This chance grows by 15% with each turn but resets to 45% after an attempt to attack. Creatures that cast spells have 1 additional cast.",
-			"description" : "{Expert Power Bond}\n\nAllied creatues have 45% chance to deal 2 damage (per crature) after each melee attack. Creatures that cast spells have 1 additional cast.",
+			"description" : "{Expert Power Bond}\n\nAllied creatures have a 45% chance to deal 2 additional magic damage per surviving creature after each melee strike, including retaliation. Spellcasting creatures gain one additional spell use.",
 			"effects" : {
 				"attack" : {
 					"val" : 45

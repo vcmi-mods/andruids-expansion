@@ -39,13 +39,6 @@
 		"hitPoints" : 125,
 		"speed" : 0,
 		"abilities" : {
-			"noAttacking" : {
-				"type" : "BATTLE_EVENT_TRIGGER",
-				"subtype" : "enchanted",
-				"addInfo" : {
-					"spell" : "spell.plagueTentNoAttack"
-				}
-			},
 
 			"plagueCasting" : {
 				"type" : "SPELLCASTER",

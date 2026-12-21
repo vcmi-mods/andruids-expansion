@@ -4,9 +4,9 @@
 		"female" : false,
 		"texts" : {
 			"name" : "Bubonic",
-			"biography" : "Even alive, Doctor Bubonic was well aware that the difference between a potent remedy and deadly toxin lied simply in the dose. He crossed this treshold long ago and now, instead of curing people, he spreads his vicious diseases to further experiment on the victims' corpses. ",
+			"biography" : "Even alive, Doctor Bubonic was well aware that the difference between a potent remedy and deadly toxin lay simply in the dose. He crossed this threshold long ago and now, instead of curing people, he spreads his vicious diseases to further experiment on the victims' corpses.",
 			"specialty" : {
-				"description" : "Increases the duration and amount of the Plague Tent's debuffs.",
+				"description" : "Increases the Plague Tent’s casts from 12 to 15 and its effect duration from 3 to 5 rounds.",
 				"tooltip" : "Machine Bonus: Plague Tent",
 				"name" : "Plague Tent"
 			}

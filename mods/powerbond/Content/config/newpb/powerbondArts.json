@@ -29,7 +29,7 @@
 			"map" : "newpb/bone1Map"
 		},
 		"text" : {
-			"description" : "{#2d9726|Lesser Powerbone}\r\n\r\nStack equipped with this curio has 10% chance to deal 2 damage (per creature) after each melee attack.\r\n\r\n{#787878|Magic that accumulates in the bones of powerbound servants can still be harnessed long after they have drawn their last breath.}",
+			"description" : "{#2d9726|Lesser Powerbone}\r\n\r\nThe equipped stack gains a 10 percentage point chance to deal 2 additional magic damage per surviving creature after each melee strike, including retaliation. This chance stacks with Power Bond, but the damage per creature does not.\r\n\r\n{#787878|Magic that accumulates in the bones of powerbound servants can still be harnessed long after they have drawn their last breath.}",
 			"event" : "You pick up a small bone wrapped in green cloth. Upon closer inspection, it turns out to be a useful trinket. Give it to one stack of your troops.",
 			"name" : "Lesser Powerbone"
 		}
@@ -65,7 +65,7 @@
 			"map" : "newpb/bone2Map"
 		},
 		"text" : {
-			"description" : "{#c32c2c|Greater Powerbone}\r\n\r\nStack equipped with this curio has 20% chance to deal 2 damage (per creature) after each melee attack.\r\n\r\n{#787878|Magic that accumulates in the bones of powerbound servants can still be harnessed long after they have drawn their last breath.}",
+			"description" : "{#c32c2c|Greater Powerbone}\r\n\r\nThe equipped stack gains a 20 percentage point chance to deal 2 additional magic damage per surviving creature after each melee strike, including retaliation. This chance stacks with Power Bond, but the damage per creature does not.\r\n\r\n{#787878|Magic that accumulates in the bones of powerbound servants can still be harnessed long after they have drawn their last breath.}",
 			"event" : "You pick up a bone wrapped in red cloth. Upon closer inspection, it turns out to be a useful trinket. Give it to one stack of your troops.",
 			"name" : "Greater Powerbone"
 		}
@@ -102,7 +102,7 @@
 		},
 		"text" : {
 			//			"description" : "{#8052ad|Hallowed Powerbone}\r\n\r\nStack equipped with this curio has 30% chance to deal 2 damage (per creature) after each melee attack.\r\n\r\n{#787878|Magic coursing through powerbound creatures slowly accumulates in one of their bones. It can still be harnessed long after their last breath.}",
-			"description" : "{#8052ad|Hallowed Powerbone}\r\n\r\nStack equipped with this curio has 30% chance to deal 2 damage (per creature) after each melee attack.\r\n\r\n{#787878|Magic that accumulates in the bones of powerbound servants can still be harnessed long after they have drawn their last breath.}",
+			"description" : "{#8052ad|Hallowed Powerbone}\r\n\r\nThe equipped stack gains a 30 percentage point chance to deal 2 additional magic damage per surviving creature after each melee strike, including retaliation. This chance stacks with Power Bond, but the damage per creature does not.\r\n\r\n{#787878|Magic that accumulates in the bones of powerbound servants can still be harnessed long after they have drawn their last breath.}",
 			"event" : "You pick up a large bone wrapped in ornamental purple cloth. Upon closer inspection, it turns out to be a useful trinket. Give it to one stack of your troops.",
 			"name" : "Hallowed Powerbone"
 		}

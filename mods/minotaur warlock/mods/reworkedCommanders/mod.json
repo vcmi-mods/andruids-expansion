@@ -1,0 +1,13 @@
+{
+	"name" : "Reworked Commanders compatibility",
+	"description" : "Assigns Brute to Minotaur Warlocks when Reworked Commanders is enabled.",
+	"version" : "1.0",
+	"modType" : "Compatibility",
+	"depends" : [
+		"reworked-commanders"
+	],
+	"heroClasses" : [
+		"config/compatibility.json"
+	],
+	"author" : "Andruids, M&M Community"
+}

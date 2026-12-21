@@ -70,17 +70,7 @@
 			"scholar" : 8,
 			"eagleEye" : 8
 		},
-		"defaultTavern" : 0,
-		"tavern" : {
-			"castle" : 0,
-			"rampart" : 1,
-			"tower" : 0,
-			"inferno" : 0,
-			"necropolis" : 1,
-			"dungeon" : 2,
-			"stronghold" : 0,
-			"fortress" : 0,
-			"conflux" : 0
-		}
+		"tavern" : {},
+		"defaultTavern" : 5
 	}
 }

@@ -1,0 +1,17 @@
+{
+	"core:creatureBank" : {
+		"types" : {
+			"damnedUtopia" : {
+				"rewards" : {
+					"modify@1" : {
+						"creatures" : {
+							"modify@1" : {
+								"type" : "wake-of-gods.level8units:bloodDragon"
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+}

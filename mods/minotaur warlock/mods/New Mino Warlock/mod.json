@@ -3,7 +3,7 @@
 	"description" : "A mod that adds a new hero.",
 	"author" : "Andruids, Kurek",
 	"contact" : "madaosoul@gmail.com",
-	"version" : "2.0",
+	"version" : "2.1",
 	"modType" : "Compatibility",
 	"depends" : [
 		"andruids-expansion.powerbond",

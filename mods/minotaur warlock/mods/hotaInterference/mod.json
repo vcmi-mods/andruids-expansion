@@ -1,0 +1,13 @@
+{
+	"name" : "HotA Interference compatibility",
+	"description" : "Matches the standard Warlock Interference skill weight.",
+	"version" : "1.0",
+	"modType" : "Compatibility",
+	"depends" : [
+		"hota.interference"
+	],
+	"heroClasses" : [
+		"config/compatibility.json"
+	],
+	"author" : "Andruids, M&M Community"
+}

@@ -10,18 +10,18 @@
 		},
 		"faction" : "necropolis",
 		"special" : true,
-		"aiValue" : 15750,
+		"aiValue" : 15000,
 		"attack" : 25,
 		"cost" : {
 			"gold" : 6000,
 			"mercury" : 2
 		},
 		"damage" : {
-			"max" : 60,
-			"min" : 35
+			"max" : 75,
+			"min" : 38
 		},
 		"defense" : 23,
-		"fightValue" : 17750,
+		"fightValue" : 12000,
 		"graphics" : {
 			"animation" : "bloodDragon.DEF",
 			"map" : "bloodDragonS.DEF",
@@ -47,20 +47,10 @@
 		},
 		"speed" : 14,
 		"abilities" : {
-			"worseMorale" : {
-				"type" : "MORALE",
-				"val" : -1,
-				"propagator" : "HERO",
-				"stacking" : "Blood Dragons"
-			},
 			"drainsLife" : {
 				"type" : "BATTLE_EVENT_TRIGGER",
 				"subtype" : "lifeDrain",
 				"val" : 40
-			},
-			"canFly" : {
-				"type" : "FLYING",
-				"subtype" : "movementFlying"
 			},
 			"undead" : {
 				"type" : "UNDEAD"
@@ -75,23 +65,14 @@
 					"OPPOSITE_SIDE"
 				],
 				"type" : "MORALE",
-				"val" : -1,
-				"stacking" : "Undead Dragons"
-			},
-			"moreDescreaseMorale" : {
-				"propagator" : "BATTLE_WIDE",
-				"propagationUpdater" : "BONUS_OWNER_UPDATER",
-				"limiters" : [
-					"OPPOSITE_SIDE"
-				],
-				"type" : "MORALE",
-				"val" : -1,
-				"stacking" : "Blood Dragons"
+				"val" : -2,
+				"stacking" : "Undead Dragons",
+				"description" : "{Reduces enemy morale}\nBlood Dragons lower the morale of enemy units by two."
 			},
 			"age" : {
 				"type" : "SPELL_AFTER_ATTACK",
-				"subtype" : "spell.age",
-				"val" : 40,
+				"subtype" : "age",
+				"val" : 50,
 				"addInfo" : [
 					1,
 					0
@@ -99,23 +80,57 @@
 			},
 			"king1" : {
 				"type" : "KING",
-				"val" : 1,
+				"val" : 0,
 				"valueType" : "ADDITIVE_VALUE"
+			},
+			"flying" : {
+				"type" : "FLYING",
+				"subtype" : "movementFlying"
+			},
+			"fearful" : {
+				"type" : "FEARFUL",
+				"val" : 10,
+				"propagator" : "BATTLE_WIDE",
+				"propagationUpdater" : "BONUS_OWNER_UPDATER",
+				"limiters" : [
+					"OPPOSITE_SIDE",
+					{
+						"type" : "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType" : "LIVING"
+					}
+				],
+				"description" : "{Fearsome}\nEnemy units have a 10% chance of freezing in fear"
+			},
+			"fearless" : {
+				"type" : "FEARFUL",
+				"valueType" : "AT_MOST",
+				"val" : 0,
+				"description" : "{Fearless}\nImmune to Fear ability."
+			},
+			"dragonSkeleton" : {
+				"type" : "SKELETON_TRANSFORMER_TARGET",
+				"subtype" : "boneDragon"
 			}
 		},
 		"stackExperience" : [
 			{
 				"bonus" : {
 					"type" : "SPELL_AFTER_ATTACK",
-					"subtype" : "spell.age"
+					"subtype" : "spell.age",
+					"valueType" : "AT_LEAST",
+					"addInfo" : [
+						1,
+						0
+					],
+					"description" : "{Aging}\nIncreases the chance to age the attacked enemy."
 				},
 				"values" : [
-					8,
-					16,
-					24,
-					32,
-					40,
-					48,
+					50,
+					50,
+					50,
+					50,
+					50,
+					50,
 					56,
 					64,
 					72,
@@ -125,7 +140,8 @@
 			{
 				"bonus" : {
 					"type" : "NEGATIVE_EFFECTS_IMMUNITY",
-					"subtype" : "fire"
+					"subtype" : "fire",
+					"description" : "Immune to negative Fire Magic effects."
 				},
 				"values" : [
 					false,
@@ -143,7 +159,8 @@
 			{
 				"bonus" : {
 					"type" : "NEGATIVE_EFFECTS_IMMUNITY",
-					"subtype" : "air"
+					"subtype" : "air",
+					"description" : "Immune to negative Air Magic effects."
 				},
 				"values" : [
 					false,
@@ -161,7 +178,8 @@
 			{
 				"bonus" : {
 					"type" : "NEGATIVE_EFFECTS_IMMUNITY",
-					"subtype" : "earth"
+					"subtype" : "earth",
+					"description" : "Immune to negative Earth Magic effects."
 				},
 				"values" : [
 					false,
@@ -179,7 +197,8 @@
 			{
 				"bonus" : {
 					"type" : "NEGATIVE_EFFECTS_IMMUNITY",
-					"subtype" : "water"
+					"subtype" : "water",
+					"description" : "Immune to negative Water Magic effects."
 				},
 				"values" : [
 					false,
@@ -192,25 +211,6 @@
 					true,
 					true,
 					true
-				]
-			},
-			{
-				"bonus" : {
-					"type" : "FEARFUL",
-					"valueType" : "AT_LEAST",
-					"description" : "PLACEHOLDER"
-				},
-				"values" : [
-					100,
-					100,
-					100,
-					100,
-					0,
-					0,
-					0,
-					0,
-					0,
-					0
 				]
 			},
 			{
@@ -230,6 +230,7 @@
 					3
 				]
 			}
-		]
+		],
+		"hasDoubleWeek" : false
 	}
 }

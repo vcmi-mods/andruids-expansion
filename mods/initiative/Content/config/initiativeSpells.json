@@ -13,8 +13,10 @@
 		"level" : 1,
 		"power" : 3,
 		"defaultGainChance" : 0,
-		"gainChance" : {},
-		"counters" : {},
+		"gainChance" : {
+		},
+		"counters" : {
+		},
 		"graphics" : {
 			"iconEffect" : "battleInitiativeEffect"
 		},
@@ -34,7 +36,7 @@
 						"bonus" : {
 							"initiativeBoost" : {
 								//						"addInfo" : 0,
-								"val" : 19,
+								"val" : 10,
 								"valueType" : "PERCENT_TO_ALL",
 								"type" : "STACKS_SPEED",
 								"duration" : "STACK_GETS_TURN"
@@ -51,15 +53,17 @@
 				}
 			},
 
-			"none" : {},
-			"basic" : {},
+			"none" : {
+			},
+			"basic" : {
+			},
 			"advanced" : {
 				"battleEffects" : {
 					"timed" : {
 						"type" : "core:timed",
 						"bonus" : {
 							"initiativeBoost" : {
-								"val" : 34
+								"val" : 20
 							}
 						}
 					}
@@ -71,14 +75,15 @@
 						"type" : "core:timed",
 						"bonus" : {
 							"initiativeBoost" : {
-								"val" : 49
+								"val" : 30
 							}
 						}
 					}
 				}
 			}
 		},
-		"targetCondition" : {},
+		"targetCondition" : {
+		},
 		"flags" : {
 			"positive" : true
 		}

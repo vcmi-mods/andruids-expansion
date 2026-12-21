@@ -6,17 +6,17 @@
 		},
 		"special" : true,
 		"faction" : "dungeon",
-		"aiValue" : 1021,
+		"aiValue" : 156,
 		"attack" : 5,
 		"damage" : {
 			"max" : 12,
 			"min" : 6
 		},
 		"cost" : {
-			"gold" : 1500
+			"gold" : 140
 		},
 		"defense" : 5,
-		"fightValue" : 916,
+		"fightValue" : 130,
 		"graphics" : {
 			"animation" : "CMEDUQ.def",
 			"map" : "AVWMEDX0.def",

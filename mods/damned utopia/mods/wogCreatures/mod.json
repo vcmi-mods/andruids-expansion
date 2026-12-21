@@ -1,0 +1,13 @@
+{
+	"name" : "wogCreatures compatibility",
+	"description" : "Use the original WoG dracolich in Damned Utopia.",
+	"version" : "1.1",
+	"modType" : "Compatibility",
+	"depends" : [
+		"wake-of-gods.creatures"
+	],
+	"objects" : [
+		"config/compatibility.json"
+	],
+	"author" : "Andruids, M&M Community"
+}
