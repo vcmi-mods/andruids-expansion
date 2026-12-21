@@ -11,9 +11,9 @@
 			"biography" : "Sullivan was a devoted servant of Lord Alamar in Enroth and as a reward, his master began teaching him magic. Soon, his potential became apparent, and lust for even more power obscured former loyalties and sentiments. Now, Sullivan is a great Warlock and Alamar's fiercest rival.",
 
 			"specialty" : {
-				"description" : "Power unleashed by his powerbound creatures deals 3 damage instead of 2.",
-				"tooltip" : "Secondary Skill bonus: Powerbond",
-				"name" : "Powerbond"
+				"description" : "Unleashed Power deals 3 magic damage per surviving creature instead of 2.",
+				"tooltip" : "Secondary Skill bonus: Power Bond",
+				"name" : "Power Bond"
 			}
 		},
 

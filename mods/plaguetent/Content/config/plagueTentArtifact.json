@@ -9,7 +9,7 @@
 		"slot" : "MACH3",
 		"text" : {
 			"name" : "Plague Tent",
-			"description" : "{Plague Tent}\r\n\r\nThe Plague Tent afflicts your enemies with a disease and has a small chance to poison then.",
+			"description" : "{Plague Tent}\n\nAfflicts living enemies with accumulating disease (70% chance) or poison (30% chance).",
 			"event" : "The Plague Tent is a source of pestilence that eats away at your foes."
 		},
 		"graphics" : {

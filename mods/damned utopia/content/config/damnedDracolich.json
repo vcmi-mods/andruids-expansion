@@ -5,12 +5,12 @@
 			"singular" : "Dracolich"
 		},
 		"advMapAmount" : {
-			"max" : 2,
+			"max" : 3,
 			"min" : 1
 		},
 		"faction" : "necropolis",
 		"special" : true,
-		"aiValue" : 15750,
+		"aiValue" : 55000,
 		"attack" : 45,
 		"cost" : {
 			"gold" : 25000,
@@ -21,7 +21,7 @@
 			"min" : 50
 		},
 		"defense" : 45,
-		"fightValue" : 17750,
+		"fightValue" : 40000,
 		"graphics" : {
 			"animation" : "dracolich.DEF",
 			"map" : "dracolichS.DEF",
@@ -60,7 +60,7 @@
 				"attack" : 1.0
 			}
 		},
-		"shots" : 4,
+		"shots" : 5,
 		"growth" : 1,
 		"hitPoints" : 800,
 		"level" : 10,
@@ -85,8 +85,9 @@
 					"OPPOSITE_SIDE"
 				],
 				"type" : "MORALE",
-				"val" : -1,
-				"stacking" : "Undead Dragons"
+				"val" : -2,
+				"stacking" : "Undead Dragons",
+				"description" : "{Reduces enemy morale}\nDracoliches lower the morale of enemy units by two"
 			},
 			"dragonBreath" : {
 				"type" : "TWO_HEX_ATTACK_BREATH"
@@ -99,16 +100,21 @@
 			},
 			"deathCloud" : {
 				"type" : "SPELL_LIKE_ATTACK",
-				"subtype" : "spell.deathCloud"
+				"subtype" : "deathCloud"
 			},
 			"canShoot" : {
 				"type" : "SHOOTER"
 			},
-			"king1" : {
-				"type" : "KING",
-				"val" : 1,
-				"valueType" : "ADDITIVE_VALUE"
+			"magicResistance" : {
+				"type" : "SPELL_DAMAGE_REDUCTION",
+				"subtype" : "any",
+				"val" : 20
+			},
+			"dragonSkeleton" : {
+				"type" : "SKELETON_TRANSFORMER_TARGET",
+				"subtype" : "boneDragon"
 			}
-		}
+		},
+		"hasDoubleWeek" : false
 	}
 }

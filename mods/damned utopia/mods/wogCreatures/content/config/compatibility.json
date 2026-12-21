@@ -1,0 +1,17 @@
+{
+	"core:creatureBank" : {
+		"types" : {
+			"damnedUtopia" : {
+				"rewards" : {
+					"modify@1" : {
+						"guards" : {
+							"modify@5" : {
+								"type" : "wake-of-gods.creatures:dracolich"
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+}

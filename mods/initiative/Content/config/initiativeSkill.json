@@ -24,7 +24,7 @@
 				"large" : "initiativeLargeBasic.png",
 				"scenarioBonus" : "bonusBlank.png"
 			},
-			"description" : "{Basic Initiative}\n\nSpeed of creatures in hero army is increased by 10% (but not movement).",
+			"description" : "{Basic Initiative}\n\nIncreases the initiative of creatures in the hero's army by 1, followed by a 10% bonus. Does not increase their movement range.",
 			//but their movement is reduced by x?
 			"effects" : {
 				"battleInitiative" : {
@@ -39,7 +39,7 @@
 				"large" : "initiativeLargeAdvanced.png",
 				"scenarioBonus" : "bonusBlank.png"
 			},
-			"description" : "{Advanced Initiative}\n\nSpeed of creatures in hero army is increased by 20% (but not movement).",
+			"description" : "{Advanced Initiative}\n\nIncreases the initiative of creatures in the hero's army by 1, followed by a 20% bonus. Does not increase their movement range.",
 			"effects" : {
 				"battleInitiative" : {
 					"val" : 2
@@ -53,7 +53,7 @@
 				"large" : "initiativeLargeExpert.png",
 				"scenarioBonus" : "bonusBlank.png"
 			},
-			"description" : "{Expert Initiative}\n\nSpeed of creatures in hero army is increased by 30% (but not movement).",
+			"description" : "{Expert Initiative}\n\nIncreases the initiative of creatures in the hero's army by 1, followed by a 30% bonus. Does not increase their movement range.",
 			"effects" : {
 				"battleInitiative" : {
 					"val" : 3
